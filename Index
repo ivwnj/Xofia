@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xofia | Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Xofia</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="graphics.html">Graphics & Printing</a></li>
+        <li><a href="typing.html">Typing & Docs</a></li>
+        <li><a href="web.html">Web Design</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Welcome to Xofia</h2>
+      <p>One name. Many solutions. Your go-to hub for design, print, typing, and tech.</p>
+    </section>
+
+    <section class="services">
+      <h3>Our Businesses</h3>
+      <ul>
+        <li><strong>Graphics & Printing:</strong> Logos, flyers, business cards, and more.</li>
+        <li><strong>Typing & Docs:</strong> CVs, academic work, proposals, and official documents.</li>
+        <li><strong>Web Design:</strong> Professional websites for businesses and individuals.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Xofia. All rights reserved.</p>
+  </footer>
+</body>
+</html>
